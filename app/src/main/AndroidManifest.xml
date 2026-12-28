@@ -64,7 +64,7 @@
             android:name=".ui.main.MainActivity"
             android:windowSoftInputMode="adjustNothing"
             android:label="@string/app_short_name"
-            android:theme="@style/Theme.Splash"
+            android:theme="@style/Theme.Tachiyomi"
             android:exported="true">
             <!-- Legacy deep link to add extension store -->
             <intent-filter android:label="@string/action_add_repo">
