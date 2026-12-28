@@ -193,4 +193,14 @@
     <color name="onTertiaryContainerYinYang">#D8E2FF</color>
     <color name="surfaceContainerLowYinYang">#272727</color>
     <color name="surfaceContainerLowestYinYang">#181818</color>
+
+    <!-- WReader Dark Editorial palette -->
+    <color name="wreader_primary">#E04450</color>
+    <color name="wreader_primary_inverse">#FFB2B8</color>
+    <color name="wreader_primary_container">#54232A</color>
+    <color name="wreader_secondary_container">#352327</color>
+    <color name="wreader_ripple">#33E04450</color>
+    <color name="wreader_background">#111216</color>
+    <color name="wreader_surface">#191A20</color>
+    <color name="wreader_surface_container">#202127</color>
 </resources>
