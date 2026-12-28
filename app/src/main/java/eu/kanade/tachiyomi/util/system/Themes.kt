@@ -24,6 +24,11 @@ enum class Themes(
         R.string.white_theme,
         R.string.dark,
     ),
+    WREADER_CRIMSON(
+        R.style.Theme_Tachiyomi_WReader,
+        AppCompatDelegate.MODE_NIGHT_FOLLOW_SYSTEM,
+        R.string.wreader_crimson_theme,
+    ),
     SPRING_AND_DUSK(
         R.style.Theme_Tachiyomi_MidnightDusk,
         AppCompatDelegate.MODE_NIGHT_FOLLOW_SYSTEM,
