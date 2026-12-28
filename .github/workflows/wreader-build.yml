@@ -37,18 +37,18 @@ jobs:
           fi
           echo "$(dirname "$SDKMANAGER")" >> "$GITHUB_PATH"
           yes | "$SDKMANAGER" --licenses || true
-          "$SDKMANAGER" --channel=3 "platforms;android-37" "build-tools;37.0.0" "ndk;23.1.7779620"
+          "$SDKMANAGER" "platforms;android-36" "build-tools;36.0.0" "ndk;23.1.7779620"
 
       - name: Set up Gradle
         uses: gradle/actions/setup-gradle@v4
 
       - name: Build WReader debug APK
-        run: ./gradlew --no-daemon :app:assembleStandardDebug
+        run: ./gradlew --no-daemon :app:assembleDevDebug
 
       - name: Upload APK artifacts
         uses: actions/upload-artifact@v4
         with:
           name: WReader-debug-apk
-          path: app/build/outputs/apk/standard/debug/*.apk
+          path: app/build/outputs/apk/dev/debug/*.apk
           if-no-files-found: error
           retention-days: 14
