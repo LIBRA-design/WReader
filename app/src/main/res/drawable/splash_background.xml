@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Keep the post-system splash window clean; Android displays the app icon
+         in its native splash screen until the first app frame is ready. -->
     <item android:drawable="@color/splashBackground" />
-    <item android:drawable="@drawable/wreader_splash" />
 </layer-list>
