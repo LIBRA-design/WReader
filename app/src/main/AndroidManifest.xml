@@ -51,8 +51,7 @@
         android:theme="@style/Theme.Tachiyomi"
         android:networkSecurityConfig="@xml/network_security_config">
         <activity
-            android:name=".ui.main.MainActivity"
-            android:windowSoftInputMode="adjustNothing"
+            android:name=".ui.main.SplashActivity"
             android:label="@string/app_short_name"
             android:theme="@style/Theme.Splash"
             android:exported="true">
@@ -60,6 +59,13 @@
                 <action android:name="android.intent.action.MAIN" />
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
+        </activity>
+        <activity
+            android:name=".ui.main.MainActivity"
+            android:windowSoftInputMode="adjustNothing"
+            android:label="@string/app_short_name"
+            android:theme="@style/Theme.Splash"
+            android:exported="true">
             <!-- Legacy deep link to add extension store -->
             <intent-filter android:label="@string/action_add_repo">
                 <action android:name="android.intent.action.VIEW" />
