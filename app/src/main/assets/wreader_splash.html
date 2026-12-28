@@ -35,7 +35,7 @@ function frame(now){t0??=now;const t=(now-t0)/1000;
  const u=c((t-3.1)/.4);svg.style.transform=`scale(${1+.05*Math.sin(Math.PI*u)})`;
  $('shine').setAttribute('x',-120+u*(W+H*.4+150));$('shine').style.display=u>0&&u<1?'':'none';
  orbit(t);
- if(t>=4.8){cancelAnimationFrame(id);if(!window.__wreaderSplashFinished){window.__wreaderSplashFinished=true;window.WReaderSplash.onFinished()}return;}id=requestAnimationFrame(frame)}
+ if(t>=4.8){cancelAnimationFrame(id);if(!window.__wreaderSplashFinished){window.__wreaderSplashFinished=true;window.WReaderSplash.finished()}return;}id=requestAnimationFrame(frame)}
 function play(){cancelAnimationFrame(id);t0=undefined;$('dim').style.display=$('card').style.display='';
  if(matchMedia('(prefers-reduced-motion: reduce)').matches){t0=-1e7;}
  id=requestAnimationFrame(frame)}
