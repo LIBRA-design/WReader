@@ -40,3 +40,5 @@ WReader is derived from the open-source TachiyomiJ2K project, which in turn buil
 This repository is distributed under the Apache License 2.0. See [LICENSE](LICENSE) for the full license text and preserve applicable notices when redistributing.
 
 WReader is an independent community project and is not affiliated with Mihon, Tachiyomi, Keiyoushi, or third-party content providers.
+
+The CI workflow builds the `DevDebug` variant on pushes to development branches. Its APK artifact is published only when the build completes successfully.
