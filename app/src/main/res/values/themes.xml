@@ -104,6 +104,23 @@
 
     <style name="Theme.Tachiyomi" parent="Theme.Base"/>
 
+    <!-- WReader's own editorial theme; other existing themes remain unchanged. -->
+    <style name="Theme.Tachiyomi.WReader" parent="Theme.Tachiyomi">
+        <item name="colorPrimary">@color/wreader_primary</item>
+        <item name="colorPrimaryInverse">@color/wreader_primary_inverse</item>
+        <item name="colorSecondary">@color/wreader_primary</item>
+        <item name="colorPrimaryContainer">@color/wreader_primary_container</item>
+        <item name="colorSecondaryContainer">@color/wreader_secondary_container</item>
+        <item name="colorControlHighlight">@color/wreader_ripple</item>
+        <item name="colorSurface">@color/wreader_background</item>
+        <item name="background">@color/wreader_background</item>
+        <item name="colorSurfaceContainer">@color/wreader_surface_container</item>
+        <item name="colorSurfaceContainerHigh">@color/wreader_surface_container</item>
+        <item name="colorSurfaceContainerHighest">@color/wreader_surface_container</item>
+        <item name="colorSurfaceContainerLow">@color/wreader_surface</item>
+        <item name="colorSurfaceContainerLowest">@color/wreader_surface</item>
+    </style>
+
     <style name="ThemeOverlay.Tachiyomi.Amoled" parent="">
         <item name="colorSurface">@color/md_black_1000</item>
         <item name="colorSurfaceContainer">@color/md_black_1000</item>
