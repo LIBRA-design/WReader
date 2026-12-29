@@ -273,8 +273,6 @@
         android:layout_height="wrap_content"
         android:background="?colorSurfaceContainer"
         android:elevation="0dp"
-        app:itemActiveIndicatorColor="?colorPrimaryContainer"
-        app:itemActiveIndicatorEnabled="true"
         app:itemRippleColor="?colorControlHighlight"
         app:labelVisibilityMode="labeled"
         app:menu="@menu/bottom_navigation"
