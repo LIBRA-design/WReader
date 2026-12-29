@@ -53,7 +53,7 @@ class EmptyView
             message: String,
             actions: List<Action>? = null,
         ) {
-            binding.imageView.setVectorCompat(drawable, com.google.android.material.R.attr.colorPrimary)
+            binding.imageView.setVectorCompat(drawable, androidx.appcompat.R.attr.colorPrimary)
             binding.textLabel.text = message
 
             binding.actionsContainer.removeAllViews()
